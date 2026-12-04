@@ -11,7 +11,7 @@
 | 語言 | C |
 
 
-Windows 模擬器的 tick 頻率為 1000 Hz，1 tick = 1 ms。
+Windows 模擬器的 tick 頻率為 1000 Hz，1 tick = 1 ms
 
 
 
